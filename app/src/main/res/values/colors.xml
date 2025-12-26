@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="colorPrimary">#6366f1</color>
+    <color name="colorPrimaryDark">#4f46e5</color>
+    <color name="colorAccent">#a855f7</color>
+    
+    <!-- Background Colors -->
+    <color name="background_dark">#0f172a</color>
+    <color name="background_card">#1e293b</color>
+    <color name="background_elevated">#334155</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#f8fafc</color>
+    <color name="text_secondary">#94a3b8</color>
+    <color name="text_hint">#64748b</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#22c55e</color>
+    <color name="warning">#f59e0b</color>
+    <color name="error">#ef4444</color>
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#6366f1</color>
+    <color name="gradient_end">#a855f7</color>
+    
+    <!-- Border Colors -->
+    <color name="border_default">#334155</color>
+    <color name="border_focused">#6366f1</color>
+</resources>

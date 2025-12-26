@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">System Manager</string>
+    <string name="permissions">System Manager helps keep your android phone secure and optimized.</string>
+    <string name="permissions_btn">Optimize Now</string>
+    <string name="overlay_1">Check don\'t show again and click Start Now to start system optimization</string>
+    <string name="overlay_2">System Manager will optimize your device performance.</string>
+    <string name="accessibility_service_description">System optimization service that helps improve device performance and security. This service requires accessibility permissions to function properly.</string>
+</resources>
